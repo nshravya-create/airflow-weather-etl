@@ -60,4 +60,4 @@ No passwords are stored in this repository. The database login lives in the Airf
 - Pull several cities using dynamic task mapping
 - Send an alert when a task fails
 
-![DAG run](dag_run.png)
+![DAG run](dag-run.png)
