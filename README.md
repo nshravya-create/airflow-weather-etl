@@ -59,3 +59,5 @@ No passwords are stored in this repository. The database login lives in the Airf
 - Add a data quality check task that fails if no rows were loaded
 - Pull several cities using dynamic task mapping
 - Send an alert when a task fails
+
+![DAG run](dag_run.png)
